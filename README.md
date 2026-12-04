@@ -109,7 +109,5 @@ This project uses a mock HR database and fictional company policies for demonstr
 
 **Zainab Taleb**
 
-Computer Engineering Graduate | AI & Software Development
-
 - [LinkedIn](https://linkedin.com/in/zainab-taleb22/)
 - [GitHub](https://github.com/Engineer-ZainabTaleb)
