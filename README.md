@@ -85,7 +85,6 @@ The project requires API keys for:
 - **Google Gemini API:** To access the Gemini language model.
 - **LangSmith:** For tracing and monitoring (optional).
 
-Configure your API keys securely using environment variables or Google Colab Secrets. Never upload API keys to GitHub.
 
 ## Testing
 
@@ -99,7 +98,6 @@ The assistant was tested with:
 - Follow-up questions using conversation memory.
 - General HR questions.
 
-All tested scenarios worked successfully.
 
 ## Important Note
 
