@@ -1,6 +1,14 @@
-# AI-Powered HR Assistant 
+# AI-Powered HR Assistant
 
-An AI-powered Human Resources Assistant built with **Python, LangChain, Google Gemini, and Gradio. The assistant uses tool calling to retrieve employee information, check leave balances, generate interview questions, and answer company policy questions.
+An AI-powered Human Resources Assistant built with **Python, LangChain, Google Gemini, and Gradio**. The assistant uses tool calling to retrieve employee information, check leave balances, generate interview questions, and answer company policy questions.
+
+## Repository
+
+[View Source Code on GitHub](https://github.com/Engineer-ZainabTaleb/AI-Powered-HR-Assistant)
+
+## Demo
+![HR Assistant Demo](images/hr_assistant.png)
+![HR Assistant Demo](images/hr_assistant_demo.png)
 
 ## Features
 
@@ -24,41 +32,60 @@ An AI-powered Human Resources Assistant built with **Python, LangChain, Google G
 
 ## Project Structure
 
-
+```text
 AI_Powered_HR_Assistant/
+│
+├── images/
+│   └── hr_assistant_demo.png
 │
 ├── AI_Powered_HR_Assistant.ipynb
 ├── requirements.txt
 ├── .gitignore
 └── README.md
-
+```
 
 ## Installation
 
 1. Clone the repository:
 
-git clone https://github.com/Engineer-ZainabTaleb/AI-Powered-HR-Assistant
-
+```bash
+git clone https://github.com/Engineer-ZainabTaleb/AI-Powered-HR-Assistant.git
+```
 
 2. Navigate to the project folder:
 
+```bash
+cd AI-Powered-HR-Assistant
+```
 
-cd AI_Powered_HR_Assistant
+3. Create and activate a virtual environment:
 
+```bash
+python -m venv venv
+```
 
-3. Install dependencies:
+On Windows:
 
+```bash
+venv\Scripts\activate
+```
 
+4. Install dependencies:
+
+```bash
 pip install -r requirements.txt
+```
 
-4. Open the notebook in Google Colab or Jupyter Notebook.
+5. Open the notebook in Google Colab or Jupyter Notebook.
 
 ## Configuration
 
 The project requires API keys for:
 
-- Google Gemini API
-- LangSmith (for tracing)
+- **Google Gemini API:** To access the Gemini language model.
+- **LangSmith:** For tracing and monitoring (optional).
+
+Configure your API keys securely using environment variables or Google Colab Secrets. Never upload API keys to GitHub.
 
 ## Testing
 
@@ -80,6 +107,9 @@ This project uses a mock HR database and fictional company policies for demonstr
 
 ## Author
 
-Zainab Taleb
+**Zainab Taleb**
 
+Computer Engineering Graduate | AI & Software Development
 
+- [LinkedIn](https://linkedin.com/in/zainab-taleb22/)
+- [GitHub](https://github.com/Engineer-ZainabTaleb)
